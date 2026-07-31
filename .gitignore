@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# Ambiente
+.env
+.env.local
+
+# Banco de dados local
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
